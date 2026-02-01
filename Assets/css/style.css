@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --primary: #ff902b;
+    --secondary: #2f2105;
+    --accents: #f9d9aa;
+    --light: #7e7d7a;
+    --font-family: "Poppins", sans-serif;
+    fill: var(--accents);
+}
+/* css common code start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+body{
+    font-family: var(--font-family);
+    background: #f6ebda;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* css common code end */
+/* nav css start */
+nav{
+    padding: 42px 0;
+}
+nav .row{
+    justify-content: space-between;
+    align-items: center;
+}
+nav .nav-menu ul li{
+    display: inline-block;
+    padding:  0 16px;
+}
+
+nav .nav-menu ul li a{
+        color: #000;
+        font-weight: 400;
+        font-size: 18px;
+}
+nav .nav-menu ul li a span{
+    color: var(--primary);
+}
+nav  input{
+    border: 1px solid #000;
+        border-radius: 35px;
+        width: 222px;
+        height: 40px;
+         background: #fff;
+}
+/* nav css end */
+/* banner css start */
+#banner .banner-text{
+    width: 60%;
+    
+}
+#banner .banner-text h1{
+        font-weight: 600;
+        font-size: 48px;
+        color: var(--secondary);
+}
+#banner .banner-text h1 span{
+    color: var(--primary);
+
+}
+#banner .banner-text p{
+        font-weight: 400;
+        font-size: 18px;
+        color: var(--light);
+        margin-bottom: 40px;
+}
+
+#banner .banner-text a span{
+  
+    color: #f4ae26;
+}
+#banner .banner-text .btn {
+    border-radius: 33px;
+    padding: 12px 32px;
+    width: 170px;
+    height: 46px;
+    box-shadow: 0 4px 32px 0 rgba(223, 195, 124, 0.25);
+    background: var(--secondary);
+    color: #fff;
+}
+#banner .banner-text .btn-2{
+    border-radius: 33px;
+        padding: 10px 24px;
+        width: 118px;
+        height: 38px;
+}
+
+#banner .banner-text .btn-2 span{
+        font-weight: 700;
+        font-size: 12px;
+        text-align: center;
+}
+#banner .banner-text a img{
+    padding: 0 10px;
+    align-items: center;
+}
+
+#banner .banner-img{
+    width: 40%;
+}
+#banner .banner-img img{
+    width: 100%;
+}
+/* banner css end */
